@@ -42,6 +42,7 @@ button, input, select { font: inherit; color: inherit; }
 .btn:hover { background: var(--pine); color: var(--paper); }
 .btn:active { transform: scale(.97); }
 .btn.small { padding: 8px 14px; font-size: 14px; white-space: nowrap; }
+.get { display: flex; flex-wrap: wrap; gap: 12px; }
 /* The replica needs script; without it the page reads as text. */
 .no-js .demo { display: none; }
 

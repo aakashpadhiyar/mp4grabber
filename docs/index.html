@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MP4Grabber: save the video a page is playing (Firefox add-on)</title>
-  <meta name="description" content="A free Firefox add-on that saves the video and audio a page plays, including HLS and DASH streams, as one file. No account, no tracking.">
+  <title>MP4Grabber: save the video a page is playing (Chrome, Brave and Firefox)</title>
+  <meta name="description" content="A free extension for Chrome, Brave and Firefox that saves the video and audio a page plays, including HLS and DASH streams, as one file. No account, no tracking.">
   <meta name="author" content="Aakash Padhiyar">
-  <meta property="og:title" content="MP4Grabber for Firefox">
+  <meta property="og:title" content="MP4Grabber for Chrome, Brave and Firefox">
   <meta property="og:description" content="Save the video a page is playing, as one file. Free, no account, no tracking.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://aakashpadhiyar.github.io/mp4grabber/">
@@ -31,7 +31,7 @@
     <a href="#saves">What it saves</a>
     <a href="#permissions">Permissions</a>
   </nav>
-  <a class="btn small" href="https://addons.mozilla.org/en-US/firefox/addon/mp4grabber/">Add to Firefox</a>
+  <a class="btn small" href="#install">Add to browser</a>
   <div class="readstrip" id="readstrip" aria-hidden="true"></div>
 </header>
 
@@ -42,10 +42,12 @@
 
   <div class="hero-row">
     <div class="hero-side">
-      <p class="lede">MP4Grabber is a Firefox add-on. It lists the video and audio a tab loads. You pick a quality and get one file.</p>
-      <a class="btn" href="https://addons.mozilla.org/en-US/firefox/addon/mp4grabber/">Add to Firefox</a>
-      <p class="fine"><b>Coming soon to the Chrome Web Store, for Chrome and Brave.</b></p>
-      <p class="fine">Free and MIT licensed. Needs Firefox 142 or newer. No account.</p>
+      <p class="lede">MP4Grabber is an extension for Chrome, Brave and Firefox. It lists the video and audio a tab loads. You pick a quality and get one file.</p>
+      <div class="get">
+        <a class="btn" href="https://chromewebstore.google.com/detail/mp4grabber/fgfmmioaejnfemdpchdbddpiclmpppdi">Add to Chrome</a>
+        <a class="btn" href="https://addons.mozilla.org/en-US/firefox/addon/mp4grabber/">Add to Firefox</a>
+      </div>
+      <p class="fine">Free and MIT licensed. No account. Brave installs from the Chrome Web Store. Needs Chrome 116 or Firefox 142, or newer.</p>
     </div>
 
     <figure class="demo">
@@ -194,7 +196,7 @@
         <div><dt>DRM</dt><dd>Netflix and other protected services. MP4Grabber detects the protection and stops.</dd></div>
         <div><dt>Live streams</dt><dd>Use Copy ffmpeg command to record one.</dd></div>
         <div><dt>Multi-period DASH</dt><dd>Copy the ffmpeg command for these as well.</dd></div>
-        <div><dt>YouTube</dt><dd>Usually not listed. It appears only when YouTube sends the player an HLS stream.</dd></div>
+        <div><dt>YouTube</dt><dd>Never saved by the Chrome and Brave version. In Firefox it is listed only when YouTube sends the player an HLS stream.</dd></div>
       </dl>
     </div>
   </div>
@@ -220,44 +222,47 @@
     </li>
     <li>
       <q>Network problem. Check your connection, then retry.</q>
-      <p>Finished parts are kept on disk, so Retry carries on from where it stopped. They are kept until you restart Firefox.</p>
+      <p>Finished parts are kept on disk, so Retry carries on from where it stopped. They are kept until you restart the browser.</p>
     </li>
     <li>
       <q>No media found on this tab yet.</q>
-      <p>Start the video, then open the panel again. If the page was open before you installed the add-on, reload it.</p>
+      <p>Start the video, then open the panel again. If the page was open before you installed MP4Grabber, reload it.</p>
     </li>
   </ul>
 </section>
 
 <section class="permissions" id="permissions">
   <div class="perm-head">
-    <h2>What Firefox will ask for, and why</h2>
+    <h2>What your browser will ask for, and why</h2>
     <p>MP4Grabber has no server, no analytics and collects no data. It contacts only the sites your media comes from: to read a stream's playlist, and to download what you save.</p>
   </div>
   <table>
     <thead><tr><th scope="col">Permission</th><th scope="col">What it is used for</th></tr></thead>
     <tbody>
       <tr><th scope="row">All websites, and web requests</th><td>Reading the type and size of responses, to list the media a tab loads.</td></tr>
-      <tr><th scope="row">Blocking web requests</th><td>Adding the page's referer to the add-on's own requests while it reads or downloads a stream.</td></tr>
+      <tr><th scope="row">Blocking web requests (Firefox) or request rules (Chrome)</th><td>Adding the page's referer to the extension's own requests while it reads or downloads a stream.</td></tr>
       <tr><th scope="row">Scripting</th><td>Reading the tab's title, poster image and video length when you open the panel.</td></tr>
       <tr><th scope="row">Unlimited storage</th><td>Holding the parts of a running download on disk, so a long video doesn't fill memory.</td></tr>
       <tr><th scope="row">Downloads</th><td>Saving your files.</td></tr>
       <tr><th scope="row">Storage</th><td>Your settings, your history and the current list.</td></tr>
-      <tr><th scope="row">Alarms</th><td>Keeping a long download running in the background.</td></tr>
+      <tr><th scope="row">Alarms (Firefox)</th><td>Keeping a long download running in the background.</td></tr>
+      <tr><th scope="row">Offscreen page (Chrome)</th><td>Handing the finished file to the browser's downloads, then closing.</td></tr>
       <tr><th scope="row">Notifications</th><td>Telling you a stream has finished. You can turn this off.</td></tr>
     </tbody>
   </table>
 </section>
 
-<section class="install">
+<section class="install" id="install">
   <h2>Add it, allow it, play something</h2>
   <ol>
-    <li><b>Add it</b> Press Add to Firefox on Mozilla's add-on page.</li>
-    <li><b>Allow it</b> Let it see the sites you visit. The panel has a button for this.</li>
+    <li><b>Add it</b> Pick your browser below and press Add on its store page.</li>
+    <li><b>Allow it</b> Let it see the sites you visit. Chrome and Brave ask when you add it. In Firefox the panel has a button for this.</li>
     <li><b>Play something</b> Open the panel and press Save.</li>
   </ol>
-  <a class="btn" href="https://addons.mozilla.org/en-US/firefox/addon/mp4grabber/">Add to Firefox</a>
-  <p class="fine" style="margin-top: 18px"><b>Coming soon to the Chrome Web Store, for Chrome and Brave.</b></p>
+  <div class="get">
+    <a class="btn" href="https://chromewebstore.google.com/detail/mp4grabber/fgfmmioaejnfemdpchdbddpiclmpppdi">Add to Chrome</a>
+    <a class="btn" href="https://addons.mozilla.org/en-US/firefox/addon/mp4grabber/">Add to Firefox</a>
+  </div>
 </section>
 
 </main>

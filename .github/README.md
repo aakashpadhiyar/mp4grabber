@@ -4,16 +4,16 @@
 
 MP4Grabber is a browser extension that lists the video and audio a page loads. You pick a quality and get one file.
 
-**[Add to Firefox](https://addons.mozilla.org/en-US/firefox/addon/mp4grabber/)** (Firefox 142 or newer)
+**[Add to Chrome or Brave](https://chromewebstore.google.com/detail/mp4grabber/fgfmmioaejnfemdpchdbddpiclmpppdi)** (Chrome 116 or newer)
 
-**Coming soon to the Chrome Web Store, for Chrome and Brave.**
+**[Add to Firefox](https://addons.mozilla.org/en-US/firefox/addon/mp4grabber/)** (Firefox 142 or newer)
 
 Free, no account, no tracking. The [website](https://aakashpadhiyar.github.io/mp4grabber/) has a working replica of the panel you can try.
 
 ## How to use it
 
-1. **Add it** from Mozilla's add-on page.
-2. **Allow it** to see the sites you visit. The panel has a button for this.
+1. **Add it** from the Chrome Web Store or Mozilla's add-on page.
+2. **Allow it** to see the sites you visit. Chrome and Brave ask when you add it. In Firefox the panel has a button for this.
 3. **Play something**, open the panel, pick a quality and press Save.
 
 ## What happens when you press Save
@@ -39,7 +39,7 @@ Downloads keep going after you close the panel.
 | DRM | Netflix and other protected services. MP4Grabber detects the protection and stops |
 | Live streams | Use Copy ffmpeg command to record one |
 | Multi-period DASH | Copy the ffmpeg command for these as well |
-| YouTube | Usually not listed |
+| YouTube | Never in the Chrome and Brave version, usually not listed in Firefox |
 
 ## Privacy
 
